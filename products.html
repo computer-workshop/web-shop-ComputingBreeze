@@ -31,92 +31,151 @@
   </header>
 
   <main>
+    <nav class="breadcrumb" aria-label="مسیر صفحه">
+      <a href="index.html">خانه</a>
+      <span>/</span>
+      <span>محصولات</span>
+    </nav>
+
     <section class="page-header">
-      <h1>همه کتاب‌ها</h1>
+      <h1>همه محصولات</h1>
       <p>مجموعه کامل کتاب‌های فروشگاه در چهار دسته‌بندی رمان، شعر، علمی و تاریخی.</p>
     </section>
 
-    <section class="filters-bar">
-      <input type="search" id="search-input" class="filter-input" placeholder="جستجوی نام کتاب...">
+    <section class="toolbar">
+      <div class="search-box">
+        <label for="search" class="sr-only">جستجوی کتاب</label>
+        <input type="search" id="search" class="filter-input" placeholder="جستجوی نام کتاب...">
+      </div>
 
-      <select id="category-filter" class="filter-select" aria-label="فیلتر دسته‌بندی">
-        <option value="all">همه دسته‌بندی‌ها</option>
-        <option value="novel">رمان</option>
-        <option value="poetry">شعر</option>
-        <option value="science">علمی</option>
-        <option value="history">تاریخی</option>
-      </select>
-
-      <select id="sort-select" class="filter-select" aria-label="مرتب‌سازی">
-        <option value="default">مرتب‌سازی پیش‌فرض</option>
-        <option value="price-asc">ارزان‌ترین</option>
-        <option value="price-desc">گران‌ترین</option>
-      </select>
+      <div class="filters" aria-label="فیلتر دسته‌بندی">
+        <button type="button" class="filter-btn active" data-category="all">همه</button>
+        <button type="button" class="filter-btn" data-category="novel">رمان</button>
+        <button type="button" class="filter-btn" data-category="poetry">شعر</button>
+        <button type="button" class="filter-btn" data-category="science">علمی</button>
+        <button type="button" class="filter-btn" data-category="history">تاریخی</button>
+      </div>
     </section>
 
     <section class="products-section">
       <div id="products-list" class="products-grid">
         <article class="product-card" data-id="1" data-category="novel" data-price="375000">
-          <img src="images/book-little-prince.webp" alt="کتاب شازده کوچولو">
+          <div class="product-card-media">
+            <a href="product.html" class="product-card-link">
+              <img src="images/book-little-prince.webp" alt="کتاب شازده کوچولو">
+            </a>
+            <span class="discount-badge">۲۰٪ تخفیف</span>
+          </div>
           <span class="category-badge">رمان</span>
-          <h3>شازده کوچولو</h3>
-          <p class="price">۳۷۵٬۰۰۰ تومان</p>
+          <h3><a href="product.html" class="product-card-link">شازده کوچولو</a></h3>
+          <p class="product-desc">روایتی شاعرانه درباره دوستی، معنا و نگاه کودکانه به جهان</p>
+          <p class="price">
+            <del class="old-price">۴۷۰٬۰۰۰ تومان</del>
+            <span>۳۷۵٬۰۰۰ تومان</span>
+          </p>
           <button type="button" class="btn add-to-cart">افزودن به سبد</button>
         </article>
 
         <article class="product-card" data-id="2" data-category="poetry" data-price="795000">
-          <img src="images/book-hafez.webp" alt="کتاب دیوان حافظ">
+          <div class="product-card-media">
+            <a href="product.html" class="product-card-link">
+              <img src="images/book-hafez.webp" alt="کتاب دیوان حافظ">
+            </a>
+            <span class="discount-badge">۲۰٪ تخفیف</span>
+          </div>
           <span class="category-badge">شعر</span>
-          <h3>دیوان حافظ</h3>
-          <p class="price">۷۹۵٬۰۰۰ تومان</p>
+          <h3><a href="product.html" class="product-card-link">دیوان حافظ</a></h3>
+          <p class="product-desc">مجموعه کامل غزلیات خواجه شمس‌الدین محمد حافظ شیرازی</p>
+          <p class="price">
+            <del class="old-price">۹۹۵٬۰۰۰ تومان</del>
+            <span>۷۹۵٬۰۰۰ تومان</span>
+          </p>
           <button type="button" class="btn add-to-cart">افزودن به سبد</button>
         </article>
 
         <article class="product-card" data-id="3" data-category="science" data-price="850000">
-          <img src="images/book-cosmos.webp" alt="کتاب کیهان">
+          <div class="product-card-media">
+            <a href="product.html" class="product-card-link">
+              <img src="images/book-cosmos.webp" alt="کتاب کیهان">
+            </a>
+          </div>
           <span class="category-badge">علمی</span>
-          <h3>کیهان</h3>
-          <p class="price">۸۵۰٬۰۰۰ تومان</p>
+          <h3><a href="product.html" class="product-card-link">کیهان</a></h3>
+          <p class="product-desc">سفری شگفت‌انگیز در تاریخ نجوم و ساختار جهان هستی</p>
+          <p class="price"><span>۸۵۰٬۰۰۰ تومان</span></p>
           <button type="button" class="btn add-to-cart">افزودن به سبد</button>
         </article>
 
         <article class="product-card" data-id="4" data-category="history" data-price="1300000">
-          <img src="images/book-sapiens.webp" alt="کتاب انسان خردمند">
+          <div class="product-card-media">
+            <a href="product.html" class="product-card-link">
+              <img src="images/book-sapiens.webp" alt="کتاب انسان خردمند">
+            </a>
+          </div>
           <span class="category-badge">تاریخی</span>
-          <h3>انسان خردمند</h3>
-          <p class="price">۱٬۳۰۰٬۰۰۰ تومان</p>
+          <h3><a href="product.html" class="product-card-link">انسان خردمند</a></h3>
+          <p class="product-desc">روایتی علمی از تاریخ تکامل بشر از دوران باستان تا امروز</p>
+          <p class="price"><span>۱٬۳۰۰٬۰۰۰ تومان</span></p>
           <button type="button" class="btn add-to-cart">افزودن به سبد</button>
         </article>
 
         <article class="product-card" data-id="5" data-category="novel" data-price="550000">
-          <img src="images/book-blind-owl.webp" alt="کتاب بوف کور">
+          <div class="product-card-media">
+            <a href="product.html" class="product-card-link">
+              <img src="images/book-blind-owl.webp" alt="کتاب بوف کور">
+            </a>
+            <span class="discount-badge">۲۰٪ تخفیف</span>
+          </div>
           <span class="category-badge">رمان</span>
-          <h3>بوف کور</h3>
-          <p class="price">۵۵۰٬۰۰۰ تومان</p>
+          <h3><a href="product.html" class="product-card-link">بوف کور</a></h3>
+          <p class="product-desc">رمان کوتاه و ماندگار صادق هدایت در ادبیات معاصر ایران</p>
+          <p class="price">
+            <del class="old-price">۶۹۰٬۰۰۰ تومان</del>
+            <span>۵۵۰٬۰۰۰ تومان</span>
+          </p>
           <button type="button" class="btn add-to-cart">افزودن به سبد</button>
         </article>
 
         <article class="product-card" data-id="6" data-category="poetry" data-price="3850000">
-          <img src="images/book-shahnameh.webp" alt="کتاب شاهنامه فردوسی">
+          <div class="product-card-media">
+            <a href="product.html" class="product-card-link">
+              <img src="images/book-shahnameh.webp" alt="کتاب شاهنامه فردوسی">
+            </a>
+          </div>
           <span class="category-badge">شعر</span>
-          <h3>شاهنامه فردوسی</h3>
-          <p class="price">۳٬۸۵۰٬۰۰۰ تومان</p>
+          <h3><a href="product.html" class="product-card-link">شاهنامه فردوسی</a></h3>
+          <p class="product-desc">حماسه بزرگ و ماندگار فرهنگ و زبان فارسی اثر حکیم فردوسی</p>
+          <p class="price"><span>۳٬۸۵۰٬۰۰۰ تومان</span></p>
           <button type="button" class="btn add-to-cart">افزودن به سبد</button>
         </article>
 
         <article class="product-card" data-id="7" data-category="science" data-price="650000">
-          <img src="images/book-brief-history-of-time.webp" alt="کتاب تاریخچه زمان">
+          <div class="product-card-media">
+            <a href="product.html" class="product-card-link">
+              <img src="images/book-brief-history-of-time.webp" alt="کتاب تاریخچه زمان">
+            </a>
+            <span class="discount-badge">۱۵٪ تخفیف</span>
+          </div>
           <span class="category-badge">علمی</span>
-          <h3>تاریخچه زمان</h3>
-          <p class="price">۶۵۰٬۰۰۰ تومان</p>
+          <h3><a href="product.html" class="product-card-link">تاریخچه زمان</a></h3>
+          <p class="product-desc">توضیح ساده و عمیق مه‌بانگ، سیاه‌چاله‌ها و ماهیت زمان</p>
+          <p class="price">
+            <del class="old-price">۷۶۵٬۰۰۰ تومان</del>
+            <span>۶۵۰٬۰۰۰ تومان</span>
+          </p>
           <button type="button" class="btn add-to-cart">افزودن به سبد</button>
         </article>
 
-        <article class="product-card" data-id="8" data-category="history" data-price="9200000">
-          <img src="images/book-ancient-iran.webp" alt="کتاب تاریخ ایران باستان">
+        <article class="product-card" data-id="8" data-category="history" data-price="980000">
+          <div class="product-card-media">
+            <a href="product.html" class="product-card-link">
+              <img src="images/book-ancient-iran.webp" alt="کتاب تاریخ ایران باستان">
+            </a>
+          </div>
           <span class="category-badge">تاریخی</span>
-          <h3>تاریخ ایران باستان</h3>
-          <p class="price">۹٬۲۰۰٬۰۰۰ تومان</p>
+          <h3><a href="product.html" class="product-card-link">تاریخ ایران باستان</a></h3>
+          <p class="product-desc">مروری جامع بر تمدن‌ها و سلسله‌های ایران پیش از اسلام</p>
+          <p class="price"><span>۹۸۰٬۰۰۰ تومان</span></p>
           <button type="button" class="btn add-to-cart">افزودن به سبد</button>
         </article>
       </div>
