@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>محصولات | کتاب‌فروشی نسیم</title>
+  <link rel="icon" href="images/logo.png">
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-container">
+      <a href="index.html" class="logo">کتاب‌فروشی نسیم</a>
+
+      <nav id="main-nav" class="main-nav">
+        <ul>
+          <li><a href="index.html">خانه</a></li>
+          <li><a href="products.html" class="active">محصولات</a></li>
+          <li><a href="cart.html">سبد خرید</a></li>
+          <li><a href="orders.html">سفارش‌های من</a></li>
+        </ul>
+      </nav>
+
+      <a href="cart.html" class="cart-icon" aria-label="سبد خرید">
+        🛒
+        <span id="cart-count">0</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <h1>همه کتاب‌ها</h1>
+      <p>مجموعه کامل کتاب‌های فروشگاه در چهار دسته‌بندی رمان، شعر، علمی و تاریخی.</p>
+    </section>
+
+    <section class="filters-bar">
+      <input type="search" id="search-input" class="filter-input" placeholder="جستجوی نام کتاب...">
+
+      <select id="category-filter" class="filter-select" aria-label="فیلتر دسته‌بندی">
+        <option value="all">همه دسته‌بندی‌ها</option>
+        <option value="novel">رمان</option>
+        <option value="poetry">شعر</option>
+        <option value="science">علمی</option>
+        <option value="history">تاریخی</option>
+      </select>
+
+      <select id="sort-select" class="filter-select" aria-label="مرتب‌سازی">
+        <option value="default">مرتب‌سازی پیش‌فرض</option>
+        <option value="price-asc">ارزان‌ترین</option>
+        <option value="price-desc">گران‌ترین</option>
+      </select>
+    </section>
+
+    <section class="products-section">
+      <div id="products-list" class="products-grid">
+        <article class="product-card" data-id="1" data-category="novel" data-price="375000">
+          <img src="images/book-little-prince.jpg" alt="کتاب شازده کوچولو">
+          <span class="category-badge">رمان</span>
+          <h3>شازده کوچولو</h3>
+          <p class="price">۳۷۵٬۰۰۰ تومان</p>
+          <button type="button" class="btn add-to-cart">افزودن به سبد</button>
+        </article>
+
+        <article class="product-card" data-id="2" data-category="poetry" data-price="795000">
+          <img src="images/book-hafez.jpg" alt="کتاب دیوان حافظ">
+          <span class="category-badge">شعر</span>
+          <h3>دیوان حافظ</h3>
+          <p class="price">۷۹۵٬۰۰۰ تومان</p>
+          <button type="button" class="btn add-to-cart">افزودن به سبد</button>
+        </article>
+
+        <article class="product-card" data-id="3" data-category="science" data-price="850000">
+          <img src="images/book-cosmos.jpg" alt="کتاب کیهان">
+          <span class="category-badge">علمی</span>
+          <h3>کیهان</h3>
+          <p class="price">۸۵۰٬۰۰۰ تومان</p>
+          <button type="button" class="btn add-to-cart">افزودن به سبد</button>
+        </article>
+
+        <article class="product-card" data-id="4" data-category="history" data-price="1300000">
+          <img src="images/book-sapiens.jpg" alt="کتاب انسان خردمند">
+          <span class="category-badge">تاریخی</span>
+          <h3>انسان خردمند</h3>
+          <p class="price">۱٬۳۰۰٬۰۰۰ تومان</p>
+          <button type="button" class="btn add-to-cart">افزودن به سبد</button>
+        </article>
+
+        <article class="product-card" data-id="5" data-category="novel" data-price="550000">
+          <img src="images/book-blind-owl.jpg" alt="کتاب بوف کور">
+          <span class="category-badge">رمان</span>
+          <h3>بوف کور</h3>
+          <p class="price">۵۵۰٬۰۰۰ تومان</p>
+          <button type="button" class="btn add-to-cart">افزودن به سبد</button>
+        </article>
+
+        <article class="product-card" data-id="6" data-category="poetry" data-price="3850000">
+          <img src="images/book-shahnameh.jpg" alt="کتاب شاهنامه فردوسی">
+          <span class="category-badge">شعر</span>
+          <h3>شاهنامه فردوسی</h3>
+          <p class="price">۳٬۸۵۰٬۰۰۰ تومان</p>
+          <button type="button" class="btn add-to-cart">افزودن به سبد</button>
+        </article>
+
+        <article class="product-card" data-id="7" data-category="science" data-price="650000">
+          <img src="images/book-brief-history-of-time.jpg" alt="کتاب تاریخچه زمان">
+          <span class="category-badge">علمی</span>
+          <h3>تاریخچه زمان</h3>
+          <p class="price">۶۵۰٬۰۰۰ تومان</p>
+          <button type="button" class="btn add-to-cart">افزودن به سبد</button>
+        </article>
+
+        <article class="product-card" data-id="8" data-category="history" data-price="9200000">
+          <img src="images/book-ancient-iran.jpg" alt="کتاب تاریخ ایران باستان">
+          <span class="category-badge">تاریخی</span>
+          <h3>تاریخ ایران باستان</h3>
+          <p class="price">۹٬۲۰۰٬۰۰۰ تومان</p>
+          <button type="button" class="btn add-to-cart">افزودن به سبد</button>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-about">
+        <h3>کتاب‌فروشی نسیم</h3>
+        <p>فروشگاه اینترنتی کتاب با هدف ترویج فرهنگ مطالعه و دسترسی آسان به کتاب‌های برگزیده.</p>
+      </div>
+
+      <div class="footer-links">
+        <h3>دسترسی سریع</h3>
+        <ul>
+          <li><a href="index.html">خانه</a></li>
+          <li><a href="products.html">محصولات</a></li>
+          <li><a href="cart.html">سبد خرید</a></li>
+          <li><a href="orders.html">سفارش‌های من</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h3>تماس با ما</h3>
+        <p>ایمیل: info@nasimbooks.ir</p>
+        <p>تلفن: ۰۲۱-۱۲۳۴۵۶۷۸</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; ۱۴۰۵ کتاب‌فروشی نسیم — تمامی حقوق محفوظ است.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
