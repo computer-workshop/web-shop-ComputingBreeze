@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>انسان خردمند | کتاب‌فروشی نسیم</title>
+  <link rel="icon" href="images/logo.png">
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-container">
+      <a href="index.html" class="logo">کتاب‌فروشی نسیم</a>
+
+      <nav id="main-nav" class="main-nav">
+        <ul>
+          <li><a href="index.html">خانه</a></li>
+          <li><a href="products.html" class="active">محصولات</a></li>
+          <li><a href="cart.html">سبد خرید</a></li>
+          <li><a href="orders.html">سفارش‌های من</a></li>
+        </ul>
+      </nav>
+
+      <a href="cart.html" class="cart-icon" aria-label="سبد خرید">
+        🛒
+        <span id="cart-count">0</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumb" aria-label="مسیر صفحه">
+      <a href="index.html">خانه</a>
+      <span>/</span>
+      <a href="products.html">محصولات</a>
+      <span>/</span>
+      <span>انسان خردمند</span>
+    </nav>
+
+    <section class="product-detail">
+      <div class="product-detail-image">
+        <img src="images/book-sapiens.webp" alt="جلد کتاب انسان خردمند نوشته یووال نوح هراری">
+      </div>
+
+      <div class="product-detail-info">
+        <span class="stock-badge">موجود در انبار</span>
+        <h1>انسان خردمند: تاریخ مختصر بشر</h1>
+        <p class="product-author">نویسنده: یووال نوح هراری | دسته‌بندی: تاریخی</p>
+
+        <div class="product-detail-price">
+          <span class="current-price">۱٬۳۰۰٬۰۰۰ تومان</span>
+        </div>
+
+        <form class="product-options">
+          <div class="option-group">
+            <label for="book-cover">نوع جلد:</label>
+            <select id="book-cover" name="cover">
+              <option value="paperback">شومیز (جلد نرم)</option>
+              <option value="hardcover">گالینگور (جلد سخت)</option>
+            </select>
+          </div>
+
+          <div class="option-group">
+            <label for="book-qty">تعداد:</label>
+            <input type="number" id="book-qty" name="quantity" value="1" min="1" max="20">
+          </div>
+        </form>
+
+        <div class="product-detail-actions">
+          <a href="cart.html" class="btn detail-add-btn">افزودن به سبد خرید</a>
+          <a href="products.html" class="detail-back-link">بازگشت به همه محصولات</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="product-description-section">
+      <h2>معرفی کتاب</h2>
+      <p>
+        «انسان خردمند» روایتی خواندنی و علمی از مسیر تکامل گونه انسان از هفتاد هزار سال پیش تا عصر حاضر است.
+        یووال نوح هراری در این کتاب بررسی می‌کند که چگونه انقلاب شناختی، انقلاب کشاورزی و انقلاب علمی
+        باعث شدند انسان خردمند جوامع پیچیده، اقتصاد، فرهنگ و فناوری مدرن را بنا کند و چه چالش‌هایی پیش روی آینده بشر است.
+      </p>
+    </section>
+
+    <section class="product-specs-section">
+      <h2>مشخصات کتاب</h2>
+      <table class="specs-table">
+        <tbody>
+          <tr>
+            <th>نویسنده</th>
+            <td>یووال نوح هراری</td>
+          </tr>
+          <tr>
+            <th>مترجم</th>
+            <td>نیک گرگین</td>
+          </tr>
+          <tr>
+            <th>دسته‌بندی</th>
+            <td>تاریخی</td>
+          </tr>
+          <tr>
+            <th>تعداد صفحات</th>
+            <td>۵۶۰ صفحه</td>
+          </tr>
+          <tr>
+            <th>قطع کتاب</th>
+            <td>رقعی</td>
+          </tr>
+          <tr>
+            <th>زبان</th>
+            <td>فارسی</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="related-products">
+      <h2>محصولات مشابه</h2>
+      <div class="related-grid">
+        <article class="product-card" data-id="8" data-category="history">
+          <a href="product.html" class="product-card-link">
+            <img src="images/book-ancient-iran.webp" alt="جلد کتاب تاریخ ایران باستان">
+          </a>
+          <div class="product-card-body">
+            <h3><a href="product.html" class="product-card-link">تاریخ ایران باستان</a></h3>
+            <p class="product-desc">مروری جامع بر تمدن‌ها و سلسله‌های ایران پیش از اسلام</p>
+            <p class="price">۹۸۰٬۰۰۰ تومان</p>
+            <a href="cart.html" class="btn">افزودن به سبد</a>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="3" data-category="science">
+          <a href="product.html" class="product-card-link">
+            <img src="images/book-cosmos.webp" alt="جلد کتاب کیهان نوشته کارل سیگن">
+          </a>
+          <div class="product-card-body">
+            <h3><a href="product.html" class="product-card-link">کیهان</a></h3>
+            <p class="product-desc">سفری شگفت‌انگیز در تاریخ نجوم و ساختار جهان هستی</p>
+            <p class="price">۸۵۰٬۰۰۰ تومان</p>
+            <a href="cart.html" class="btn">افزودن به سبد</a>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="7" data-category="science">
+          <a href="product.html" class="product-card-link">
+            <img src="images/book-brief-history-of-time.webp" alt="جلد کتاب تاریخچه زمان نوشته استیون هاوکینگ">
+          </a>
+          <div class="product-card-body">
+            <h3><a href="product.html" class="product-card-link">تاریخچه زمان</a></h3>
+            <p class="product-desc">توضیح ساده و عمیق از مه‌بانگ، سیاه‌چاله‌ها و ماهیت زمان</p>
+            <p class="price">۶۵۰٬۰۰۰ تومان</p>
+            <a href="cart.html" class="btn">افزودن به سبد</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-about">
+        <h3>کتاب‌فروشی نسیم</h3>
+        <p>فروشگاه اینترنتی کتاب با هدف ترویج فرهنگ مطالعه و دسترسی آسان به کتاب‌های برگزیده.</p>
+      </div>
+
+      <div class="footer-links">
+        <h3>دسترسی سریع</h3>
+        <ul>
+          <li><a href="index.html">خانه</a></li>
+          <li><a href="products.html">محصولات</a></li>
+          <li><a href="cart.html">سبد خرید</a></li>
+          <li><a href="orders.html">سفارش‌های من</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h3>تماس با ما</h3>
+        <p>ایمیل: info@nasimbooks.ir</p>
+        <p>تلفن: ۰۲۱-۱۲۳۴۵۶۷۸</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; ۱۴۰۵ کتاب‌فروشی نسیم — تمامی حقوق محفوظ است.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
