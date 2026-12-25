@@ -328,3 +328,42 @@ main {
   font-size: 0.9rem;
   color: #9ca3af;
 }
+
+@media (max-width: 768px) {
+  .header-container {
+    flex-wrap: wrap;
+  }
+
+  .main-nav {
+    order: 3;
+    width: 100%;
+  }
+
+  .main-nav ul {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 2rem 1.5rem;
+    text-align: center;
+  }
+
+  .hero-content h1 {
+    font-size: 1.7rem;
+  }
+
+  .hero-image img {
+    height: 220px;
+  }
+
+  .special-offer {
+    padding: 2rem 1.25rem;
+  }
+
+  .offer-content h2 {
+    font-size: 1.45rem;
+  }
+}
