@@ -1363,3 +1363,12 @@ main {
     padding: 0.5rem 0.25rem;
   }
 }
+
+/* ===== Phase 2: Add-to-Cart Button Feedback ===== */
+.btn.added {
+  background-color: #15803d;
+}
+
+.btn.added:hover {
+  background-color: #166534;
+}
