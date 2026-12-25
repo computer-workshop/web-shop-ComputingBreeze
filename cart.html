@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>سبد خرید | کتاب‌فروشی نسیم</title>
+  <link rel="icon" href="images/logo.png">
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-container">
+      <a href="index.html" class="logo">کتاب‌فروشی نسیم</a>
+
+      <nav id="main-nav" class="main-nav">
+        <ul>
+          <li><a href="index.html">خانه</a></li>
+          <li><a href="products.html">محصولات</a></li>
+          <li><a href="cart.html" class="active">سبد خرید</a></li>
+          <li><a href="orders.html">سفارش‌های من</a></li>
+        </ul>
+      </nav>
+
+      <a href="cart.html" class="cart-icon" aria-label="سبد خرید">
+        🛒
+        <span id="cart-count">0</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <h1>سبد خرید</h1>
+      <p>کتاب‌های انتخاب‌شده را بررسی کن و سفارش خود را نهایی کن.</p>
+    </section>
+
+    <section class="cart-layout">
+      <div id="cart-items" class="cart-items">
+        <article class="cart-item" data-id="1">
+          <img src="images/book-little-prince.jpg" alt="کتاب شازده کوچولو">
+          <div class="cart-item-info">
+            <h3>شازده کوچولو</h3>
+            <p class="price">۳۷۵٬۰۰۰ تومان</p>
+          </div>
+          <div class="quantity-controls">
+            <button type="button" class="qty-btn qty-decrease" aria-label="کاهش تعداد">−</button>
+            <span class="qty-value">1</span>
+            <button type="button" class="qty-btn qty-increase" aria-label="افزایش تعداد">+</button>
+          </div>
+          <button type="button" class="remove-btn" aria-label="حذف از سبد">حذف</button>
+        </article>
+
+        <article class="cart-item" data-id="2">
+          <img src="images/book-hafez.jpg" alt="کتاب دیوان حافظ">
+          <div class="cart-item-info">
+            <h3>دیوان حافظ</h3>
+            <p class="price">۷۹۵٬۰۰۰ تومان</p>
+          </div>
+          <div class="quantity-controls">
+            <button type="button" class="qty-btn qty-decrease" aria-label="کاهش تعداد">−</button>
+            <span class="qty-value">1</span>
+            <button type="button" class="qty-btn qty-increase" aria-label="افزایش تعداد">+</button>
+          </div>
+          <button type="button" class="remove-btn" aria-label="حذف از سبد">حذف</button>
+        </article>
+      </div>
+
+      <aside class="cart-summary">
+        <h2>خلاصه سفارش</h2>
+
+        <div class="summary-row">
+          <span>جمع کل کالاها</span>
+          <span id="cart-subtotal">۱٬۱۷۰٬۰۰۰ تومان</span>
+        </div>
+
+        <div class="summary-row">
+          <span>هزینه ارسال</span>
+          <span id="cart-shipping">رایگان</span>
+        </div>
+
+        <div class="summary-row summary-total">
+          <span>مبلغ قابل پرداخت</span>
+          <span id="cart-total">۱٬۱۷۰٬۰۰۰ تومان</span>
+        </div>
+
+        <button type="button" id="checkout-btn" class="btn checkout-btn">تکمیل خرید و ثبت سفارش</button>
+        <a href="products.html" class="continue-shopping">ادامه خرید و بازگشت به محصولات</a>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-about">
+        <h3>کتاب‌فروشی نسیم</h3>
+        <p>فروشگاه اینترنتی کتاب با هدف ترویج فرهنگ مطالعه و دسترسی آسان به کتاب‌های برگزیده.</p>
+      </div>
+
+      <div class="footer-links">
+        <h3>دسترسی سریع</h3>
+        <ul>
+          <li><a href="index.html">خانه</a></li>
+          <li><a href="products.html">محصولات</a></li>
+          <li><a href="cart.html">سبد خرید</a></li>
+          <li><a href="orders.html">سفارش‌های من</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h3>تماس با ما</h3>
+        <p>ایمیل: info@nasimbooks.ir</p>
+        <p>تلفن: ۰۲۱-۱۲۳۴۵۶۷۸</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; ۱۴۰۵ کتاب‌فروشی نسیم — تمامی حقوق محفوظ است.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
