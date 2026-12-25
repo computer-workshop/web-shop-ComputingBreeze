@@ -1372,3 +1372,18 @@ main {
 .btn.added:hover {
   background-color: #166534;
 }
+
+/* ===== Phase 2: Dynamic Visibility Utilities ===== */
+.hidden {
+  display: none !important;
+}
+
+#cart-empty.show,
+#orders-empty.show {
+  display: block;
+}
+
+.qty-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
